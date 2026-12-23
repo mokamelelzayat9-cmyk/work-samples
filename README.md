@@ -54,4 +54,4 @@ Section and elevation drawings of an arched canopy structure carrying solar pane
 
 ![Detailed section with heights from ground](solar-canopy/04-detailed-section-heights.jpg)
 
-_Course: [course name to be added]._
+_Course: Eng. Mohamed Emam's course._
